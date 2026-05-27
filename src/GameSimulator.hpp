@@ -138,7 +138,6 @@ public:
                     }
                 }
             }
-            applyGravity(board);
         } else {
             creationHints = { { (int)move.x1, (int)move.y1 }, { (int)move.x2, (int)move.y2 } };
         }

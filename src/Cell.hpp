@@ -84,7 +84,7 @@ struct Cell {
     string toString() const {
         switch (kind) {
             case Kind::Empty: return "..";
-            case Kind::Gem:   return string(1, "YWBRGOP"[color % 7]) + (isPowered() ? "*" : " ");
+            case Kind::Gem:   return string(1, "YWBRPOG"[color % 7]) + (isPowered() ? "*" : " ");
             case Kind::Rock:  return "##";
             case Kind::Bomb:  return "B" + to_string(meta);
             case Kind::Hyper: return "H!";
